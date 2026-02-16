@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Smart Student Task Manager</h1>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter your task...">
+            <input type="date" id="dueDate">
+            <button id="addBtn">Add Task</button>
+
+        </div>
+        <div class="filters">
+            <button onclick="clearAllTasks()">Clear All</button>
+
+    <button onclick="filterTasks('all')">All</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+    <button onclick="filterTasks('pending')">Pending</button>
+</div>
+
+
+        <ul id="taskList">
+            <!-- Tasks will appear here -->
+        </ul>
+        <div id="taskCounter">
+    Total: 0 | Completed: 0 | Pending: 0
+</div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</body>
+</html>
